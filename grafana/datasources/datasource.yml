@@ -1,0 +1,54 @@
+apiVersion: 1
+
+datasources:
+  - name: Metrics
+    type: elasticsearch
+    access: proxy
+    url: http://es01:9200
+    isDefault: false
+    jsonData:
+      index: "metrics"
+      timeField: "window_start"
+
+  - name: Suspicious Ips
+    type: elasticsearch
+    access: proxy
+    url: http://es01:9200
+    isDefault: false
+    jsonData:
+      index: "suspicious_ips"
+      timeField: "window_start"
+
+  - name: Hot Paths
+    type: elasticsearch
+    access: proxy
+    url: http://es01:9200
+    isDefault: false
+    jsonData:
+      index: "hot_paths"
+      timeField: "window_start"
+
+  - name: Top URL
+    type: elasticsearch
+    access: proxy
+    url: http://es01:9200
+    isDefault: false
+    jsonData:
+      index: "top_urls"
+      timeField: ""
+
+  - name: Top IP
+    type: elasticsearch
+    access: proxy
+    url: http://es01:9200
+    isDefault: false
+    jsonData:
+      index: "top_ips"
+      timeField: ""
+
+  # - name: Prometheus
+  #   type: prometheus
+  #   url: http://prometheus:9090
+  #   isDefault: true
+  #   access: proxy
+  #   editable: true

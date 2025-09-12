@@ -1,2 +1,3 @@
 data/
 batch_layer/client_hostname.csv
+nifi_data/
